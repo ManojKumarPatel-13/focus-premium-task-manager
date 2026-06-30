@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus - Premium Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="navLeft">
+                <h2>ToDo</h2>
+            </div>
+            <div class="navCenter">
+                <input type="text" placeholder="Search Tasks" id="searchField">
+                <button id = "searchDone-btn">Search Done</button>
+            </div>
+            <div class="navRight" id="addTask">
+                <button>Add Tasks</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div class="filters">
+                <p><span>Filters Coming Soon</span></p>
+            </div>
+
+            <div class="to-do" id="toDoAppear"></div>
+
+            <div class="sectionFooter">
+                <p><span>Focus Premium Task Manager • Built for deep work and high productivity.</span></p>
+            </div>
+        </section>
+
+        <aside>
+            <p><span>Metadata of tasks</span> and <span>Progress Report</span> <span>Coming soon...</span></p>
+        </aside>
+    </main>
+
+    <div class="addTaskBlur none" id="addTaskBlur">
+        <div class="addTask">
+            <h2>Add Task</h2>
+            <input type="text" placeholder="Task Heading" id="taskHeading">
+            <textarea name="aboutTask" id="aboutTask" placeholder="aboutTask"></textarea>
+            <button id="adding-task-done">Done</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

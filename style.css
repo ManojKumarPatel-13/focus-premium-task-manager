@@ -1,0 +1,223 @@
+:root {
+  /* dark theme */
+  --bg-dark: hsl(220, 12%, 5%);
+  --bg-dark-card: #17181c;
+  --dark-border: #262930;
+  --dark-text-primary: #f3f4f6;
+  --dark-text-secondary: #95a1b3;
+  --dark-text-muted: #5c606a;
+  --dark-accent: #3f89e3;
+  --dark-accent-dim: rgb(159, 127, 255);
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-dark);
+  color: var(--dark-text-primary);
+}
+
+nav {
+  display: flex;
+  border-bottom: 3px solid var(--dark-border);
+  padding: 10px;
+}
+
+nav > div.navLeft {
+  width: 15%;
+  display: flex;
+  align-items: center;
+  padding-left: 30px;
+}
+
+nav > div.navCenter {
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+nav > div.navCenter > input {
+  padding: 6px 10px;
+  width: 80%;
+  font-size: 1rem;
+  font-weight: 300;
+  background: transparent;
+  border: 1px solid var(--dark-border);
+  border-radius: 10px;
+  color: white;
+  margin-right: 30px;
+}
+
+nav > div.navRight {
+  width: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  padding: 6px 15px;
+  background-image: linear-gradient(135deg, #5b5cde, #a855f7);
+  color: var(--dark-text-primary);
+  border: 1px solid var(--dark-border);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+main {
+  display: flex;
+}
+
+aside {
+  width: 15vw;
+  height: 93.7vh;
+  border-left: 1px solid var(--dark-border);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+aside > p {
+  display: flex;
+  flex-direction: column;
+}
+
+section {
+  width: 85vw;
+  display: flex;
+  flex-direction: column;
+}
+
+section > div.filters {
+  height: 5%;
+  padding: 8px;
+  border-bottom: 1px solid var(--dark-border);
+  text-align: center;
+}
+
+section > div.to-do {
+  height: 90%;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 350px;
+  gap: 20px;
+}
+
+section > div.sectionFooter {
+  height: 5%;
+  text-align: center;
+  padding: 7px;
+}
+
+div.task {
+  height: 35vh;
+  width: 17vw;
+  border: 1px solid var(--dark-border);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-dark-card);
+  text-align: center;
+}
+
+div.task > div.taskHeading {
+  width: 100%;
+  height: 15%;
+  border-bottom: 1px solid var(--dark-border);
+  padding: 10px;
+  color: var(--dark-text-primary);
+}
+
+div.task > div.aboutTask {
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div.task > div.tags {
+  height: 25%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div.task > div.taskButton {
+  width: 100%;
+  height: 15%;
+}
+
+div.addTaskBlur {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(15, 15, 18, 0.85);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+div.addTask {
+  position: fixed;
+  top: 200px;
+  left: 350px;
+  z-index: 10;
+  border: 1px solid var(--dark-border);
+  border-radius: 10px;
+  background: var(--bg-dark-card);
+  height: 50vh;
+  width: 50vw;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 25px;
+  text-align: center;
+}
+
+div.addTask h2 {
+  border-bottom: 1px solid var(--dark-border);
+  padding: 10px;
+}
+
+div.addTask input {
+  padding: 15px 10px;
+  background: transparent;
+  border: 1px solid var(--dark-border);
+  border-radius: 8px;
+  color: var(--dark-text-primary);
+}
+
+div.addTask textarea {
+  height: 35%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid var(--dark-border);
+  border-radius: 8px;
+  color: var(--dark-text-primary);
+}
+
+div.addTask button {
+  margin-top: 15px;
+  padding: 10px;
+  font-size: 1.3rem;
+}
+
+.addTaskBlur.none {
+  display: none;
+  opacity: 0;
+}
